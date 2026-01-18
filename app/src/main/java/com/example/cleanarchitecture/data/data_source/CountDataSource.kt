@@ -17,7 +17,7 @@ class CountDataSource {
     }
     fun decrement() {
         count--
-        countOfDecrement--
+        countOfDecrement++
         typeOfOperation = 2
     }
     fun reset() {
